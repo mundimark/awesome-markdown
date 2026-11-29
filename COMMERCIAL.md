@@ -5,6 +5,7 @@
 ## Markdown Link Validation
 
 - [Markdown Link Checker](https://alltoolsverse.com/tools/markdown-link-checker/) - scan inline Markdown links, extract labels and destinations, and flag empty or malformed URLs. Runs locally in the browser with no signup.
+- [Destiny Citation & Markdown Auditor](https://nandai.org/formats/bibtex-doi-ris-markdown-sqlite-portability) - local macOS and CLI verification of Markdown citations, BibTeX/RIS files, and DOI/ISSN/arXiv/ISBN checksums with zero cloud upload.
 
 
 ## Convert to Markdown Tools
