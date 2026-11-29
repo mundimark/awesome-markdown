@@ -101,6 +101,8 @@
 
 ### Hypertext Markup Language (HTML) to Markdown
 
+**KeepThread** (web: [keepthread.jianlanzhiwei.com](https://keepthread.jianlanzhiwei.com), Chrome Web Store: [KeepThread](https://chromewebstore.google.com/detail/mgoimbdbkbfkkobhbbfflmhjklfppkaf)) 100% local Chrome & Edge extension (File System Access API, zero cloud, no `<all_urls>`) that exports and losslessly re-syncs ChatGPT, Claude, Gemini, Perplexity, DeepSeek, Grok, Kimi, and GLM web threads directly into local Markdown / Obsidian Vault folders while preserving handwritten notes, YAML frontmatter, `#tags`, and `[[backlinks]]`. Also includes a free browser-only [AI LaTeX to Obsidian Fixer](https://keepthread.jianlanzhiwei.com/tools/fix-ai-latex.html). Freemium (single-thread Markdown & image ZIP export free forever; optional $19 one-time Lifetime Pro).
+
 
 ### Source Code to Markdown
 
