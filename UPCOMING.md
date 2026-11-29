@@ -37,6 +37,8 @@
 
 **wiki** (web: [docs.plasma.ai/wiki](https://docs.plasma.ai/wiki), github: [plasma-ai/wiki](https://github.com/plasma-ai/wiki), pypi: [plasma-wiki](https://pypi.org/project/plasma-wiki/)) Python CLI and Agent Skill for building and maintaining indexed Markdown knowledge bases. Generates deterministic hierarchical indexes and cross-links, with scoped map, search, read, update, and lint workflows. Apache-2.0.
 
+**docs-to-rag** (web: [tools.leerio.app](https://tools.leerio.app/), github: [librevlad/docs-to-rag](https://github.com/librevlad/docs-to-rag)) Turn a documentation website into clean Markdown, then into RAG-ready chunks split at headings without breaking fenced code blocks. Python, MIT.
+
 
 ### Babelmark
 
