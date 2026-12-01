@@ -93,6 +93,7 @@
 ### PDF / Office Documents to Markdown
 
 - [FolioMD](https://foliomd.es) - Free online PDF to Markdown converter with OCR, table extraction, and image support.
+- [NexcoreFileRead on MyOnlineTools](https://myonlinetools.top/tools/nexcorefileread/) ([source](https://github.com/yan-stone-computer/NexcoreFileRead)) - Open-source (MIT), 100% browser-local PDF/DOCX/XLSX/PPTX to Markdown converter running in an isolated CSP sandbox with zero server uploads.
 
 ### WordStar to Markdown
 
