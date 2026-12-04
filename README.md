@@ -324,7 +324,7 @@ Is extensible with [plugins](https://www.npmjs.com/search?q=keywords:markdown-it
 (web: [markdown-to-jsx.quantizor.dev](https://markdown-to-jsx.quantizor.dev), github: [markdown-to-jsx :octocat:](https://github.com/quantizor/markdown-to-jsx), [npm](https://www.npmjs.com/package/markdown-to-jsx)) A very fast and versatile markdown toolchain. Output to AST, React, React Native, SolidJS, Vue, HTML, and more!
 
 **Syncfusion Markdown to HTML Converter**
-(web: [syncfusion.com/free-tools/online-markdown-to-html-converter](https://www.syncfusion.com/free-tools/online-markdown-to-html-converter/)) Free online tool that converts Markdown to HTML.
+(web: [syncfusion.com/free-tools/online-markdown-to-html-converter](https://www.syncfusion.com/free-tools/online-markdown-to-html-converter/)) Free online tool that converts Markdown to HTML directly in the browser, with no installation needed.
 
 ### Babelmark
 
