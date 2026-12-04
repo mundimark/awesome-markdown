@@ -37,6 +37,8 @@
 
 **wiki** (web: [docs.plasma.ai/wiki](https://docs.plasma.ai/wiki), github: [plasma-ai/wiki](https://github.com/plasma-ai/wiki), pypi: [plasma-wiki](https://pypi.org/project/plasma-wiki/)) Python CLI and Agent Skill for building and maintaining indexed Markdown knowledge bases. Generates deterministic hierarchical indexes and cross-links, with scoped map, search, read, update, and lint workflows. Apache-2.0.
 
+**RichView** (web: [richview.ai](https://richview.ai), github: [1vecera/richview](https://github.com/1vecera/richview)) Offline CLI that turns Rich Markdown, plain markdown with blocks for charts, callouts, metrics and tables, into one self-contained HTML report in your company style. Built for coding agents such as Claude Code, Codex and Cursor. Also renders slides and has a VS Code extension. MIT-licensed.
+
 
 ### Babelmark
 
