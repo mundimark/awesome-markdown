@@ -7,6 +7,10 @@
 - [Markdown Link Checker](https://alltoolsverse.com/tools/markdown-link-checker/) - scan inline Markdown links, extract labels and destinations, and flag empty or malformed URLs. Runs locally in the browser with no signup.
 
 
+## Markdown to HTML APIs
+
+- [TexToolsAI](https://texttoolsai.org) - REST API that converts Markdown to sanitized HTML (marked plus a sanitize-html allow-list, GitHub-Flavored Markdown on by default). Free browser playground, documented endpoint, paid Pro plan for API keys.
+
 ## Convert to Markdown Tools
 
 ### Hypertext Markup Language (HTML) to Markdown
