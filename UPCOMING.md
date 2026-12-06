@@ -37,6 +37,8 @@
 
 **wiki** (web: [docs.plasma.ai/wiki](https://docs.plasma.ai/wiki), github: [plasma-ai/wiki](https://github.com/plasma-ai/wiki), pypi: [plasma-wiki](https://pypi.org/project/plasma-wiki/)) Python CLI and Agent Skill for building and maintaining indexed Markdown knowledge bases. Generates deterministic hierarchical indexes and cross-links, with scoped map, search, read, update, and lint workflows. Apache-2.0.
 
+**CardCraft** (web: [zidliu11-ops.github.io/cardcraft](https://zidliu11-ops.github.io/cardcraft/), github: [zidliu11-ops/cardcraft](https://github.com/zidliu11-ops/cardcraft)) Browser-local Markdown to 1080x1440 (3:4) PNG knowledge card generator built with native HTML5 Canvas in a single zero-dependency file (~41 KB). Runs entirely offline (`Network = 0`, no login required) with multi-card pagination, theme presets, and watermark-free local export. Open source under the MIT license.
+
 
 ### Babelmark
 
