@@ -37,6 +37,7 @@
 
 **wiki** (web: [docs.plasma.ai/wiki](https://docs.plasma.ai/wiki), github: [plasma-ai/wiki](https://github.com/plasma-ai/wiki), pypi: [plasma-wiki](https://pypi.org/project/plasma-wiki/)) Python CLI and Agent Skill for building and maintaining indexed Markdown knowledge bases. Generates deterministic hierarchical indexes and cross-links, with scoped map, search, read, update, and lint workflows. Apache-2.0.
 
+**Markdown Text Editor** (web: [frutjam.com/plugins/markdown-editor](https://frutjam.com/plugins/markdown-editor), github: [nezanuha/markdown-text-editor](https://github.com/nezanuha/markdown-text-editor), npm: [markdown-text-editor](https://www.npmjs.com/package/markdown-text-editor)) Turns a plain HTML textarea into a Markdown editor without replacing it, so normal form submission, validation and required fields keep working on a server-rendered page. Hybrid WYSIWYG and plain editing modes, live preview, find and replace, table editing, draft recovery, merge tags, image uploads, 56 interface languages with RTL, four themes. Works with Django, Laravel, Rails, PHP and Node, or with no framework at all. TypeScript types included. MIT-licensed.
 
 ### Babelmark
 
