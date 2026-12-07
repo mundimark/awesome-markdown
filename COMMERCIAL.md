@@ -21,6 +21,10 @@
 
 - [tweet.md](https://tweet.md) - Replace x.com with tweet.md in any post, article or profile URL - get back clean Markdown.
 
+### AI Chats to Markdown
+
+- [Chat to Markdown](https://chattomarkdown.com), [(Chrome Web Store)](https://chromewebstore.google.com/detail/chat-to-markdown-auto-sav/omghghflcjkgoeilaljlomahdjdjgijo) - Chrome extension that saves ChatGPT, Claude, Gemini and other AI chats as Markdown files in a local folder or Obsidian vault, with YAML properties, images next to the file and math kept as LaTeX. Keeps each file updated as the chat continues. Free plan with a chat limit.
+
 ## Markdown to Portable Document Format (PDF)
 
 - [MarkDone](https://markdone.dev/markdown-to-pdf/) - convert Markdown to PDF locally in your browser with live preview, tables, code blocks, and Mermaid diagrams. No upload, no account needed. Freemium.
