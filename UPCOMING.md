@@ -111,6 +111,8 @@
 
 ### JSON to Markdown
 
+**chatgpt-export-to-markdown** (github: [artyomshimanski/chatgpt-export-to-markdown](https://github.com/artyomshimanski/chatgpt-export-to-markdown), npm: [chatgpt-export-to-markdown](https://www.npmjs.com/package/chatgpt-export-to-markdown)) Converts the ChatGPT data export (`conversations.json`) into one Markdown file per chat, with YAML front matter (title, source, url, created, updated, tags) for Obsidian, Logseq or any notes app. One file, Node 20+, no dependencies: `npx chatgpt-export-to-markdown <export-folder> <output-folder>`. MIT-licensed.
+
 ## Book Services
 
 ## Protocol
