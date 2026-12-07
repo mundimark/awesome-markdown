@@ -93,6 +93,7 @@
 ### PDF / Office Documents to Markdown
 
 - [FolioMD](https://foliomd.es) - Free online PDF to Markdown converter with OCR, table extraction, and image support.
+- [Docr’d PDF to Markdown](https://getdocrd.com/pdf-to-markdown) - Free in-browser PDF to Markdown converter for PDFs that hold text; nothing is uploaded and no signup. Scans, equations and tables need Docr’d’s paid hosted reconstruction. Not open source.
 
 ### WordStar to Markdown
 
