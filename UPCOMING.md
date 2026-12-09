@@ -101,6 +101,8 @@
 
 ### Hypertext Markup Language (HTML) to Markdown
 
+**Savault** (GitHub: [dreambridgelab/savault](https://github.com/dreambridgelab/savault)) A Node.js CLI that saves a public web article as a local Markdown note with the original URL in its YAML frontmatter.
+
 
 ### Source Code to Markdown
 
