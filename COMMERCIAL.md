@@ -29,3 +29,9 @@
 ## Mermaid Diagrams to Portable Document Format (PDF)
 
 - [Mermaid Online](https://mermaidonline.org) - free browser-based Mermaid diagram converter for previewing diagrams and exporting PNG, SVG, JPG, WebP, and PDF assets. No signup or watermark.
+
+## Markdown Cheatsheets / Quick References
+
+- [Markdown Cheat Sheet @ Easy Markdown Editor](https://easymarkdowneditor.com/markdown-cheat-sheet) - basic and GitHub Flavored Markdown syntax in copy-ready tables (tables, task lists, heading anchors, escaping), plus common HTML-in-Markdown tags, next to a free online editor for trying each example. No signup.
+
+
