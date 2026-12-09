@@ -33,5 +33,3 @@
 ## Markdown Cheatsheets / Quick References
 
 - [Markdown Cheat Sheet @ Easy Markdown Editor](https://easymarkdowneditor.com/markdown-cheat-sheet) - basic and GitHub Flavored Markdown syntax in copy-ready tables (tables, task lists, heading anchors, escaping), plus common HTML-in-Markdown tags, next to a free online editor for trying each example. No signup.
-
-
