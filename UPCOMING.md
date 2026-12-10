@@ -54,6 +54,7 @@
 ### Markdown to Website / Blog
 
 **Glyph** (web: [`glyph-md.github.io`](https://glyph-md.github.io), github: [`hamidfzm/glyph` :octocat:](https://github.com/hamidfzm/glyph)) - native, cross-platform desktop app to view and edit folders of Markdown, with export to HTML, PDF, DOCX, and EPUB. GitHub Flavored Markdown, KaTeX math, Mermaid diagrams, wikilinks, and a graph view. Free & open source (MIT), built with Rust/Tauri.
+**PzzaDocs** (web: [`docs.pzza.works`](https://docs.pzza.works), github: [`pzzaworks/pzza-docs` :octocat:](https://github.com/pzzaworks/pzza-docs), npm: [`pzzadocs`](https://www.npmjs.com/package/pzzadocs)) - documentation framework for Next.js that turns folders of MDX and Markdown into a docs site with a sidebar, client-side search, Shiki code blocks, Mermaid diagrams, KaTeX math, and llms.txt output. Free & open source (MIT).
 
 
 ### Markdown to Email
