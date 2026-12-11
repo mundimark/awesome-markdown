@@ -24,6 +24,7 @@
 ## Markdown to Portable Document Format (PDF)
 
 - [MarkDone](https://markdone.dev/markdown-to-pdf/) - convert Markdown to PDF locally in your browser with live preview, tables, code blocks, and Mermaid diagrams. No upload, no account needed. Freemium.
+- [MarkdownEdit](https://markdownedit.app/en/markdown-to-pdf/) - convert Markdown to PDF in your browser with a live preview; Mermaid diagrams, LaTeX math, tables and code blocks are kept. Also exports Word (.docx) and HTML. No signup. Free.
 - [pdfmarkdown.app](https://pdfmarkdown.app/markdown-to-pdf) - convert Markdown to PDF in your browser with a side-by-side live preview and themes; tables, code blocks, math (LaTeX) and images all render, and you can import a .zip of Markdown files and images. No upload, no signup. Free. Also PDF to Markdown.
 
 ## Mermaid Diagrams to Portable Document Format (PDF)
