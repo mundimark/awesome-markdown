@@ -101,6 +101,8 @@
 
 ### Hypertext Markup Language (HTML) to Markdown
 
+**html-table-colspan-csv-markdown** (github: [ballostark-wq/html-table-colspan-csv-markdown](https://github.com/ballostark-wq/html-table-colspan-csv-markdown), web: [cleantable-pro.pages.dev](https://cleantable-pro.pages.dev)) Zero-dependency Python 3 and Node.js CLI/library that reconstructs nested `rowspan` and `colspan` HTML tables into an exact 2D virtual grid and exports aligned GitHub-Flavored Markdown (GFM) tables, CSV, TSV, and JSON offline. MIT-licensed.
+
 
 ### Source Code to Markdown
 
