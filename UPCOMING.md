@@ -37,6 +37,8 @@
 
 **wiki** (web: [docs.plasma.ai/wiki](https://docs.plasma.ai/wiki), github: [plasma-ai/wiki](https://github.com/plasma-ai/wiki), pypi: [plasma-wiki](https://pypi.org/project/plasma-wiki/)) Python CLI and Agent Skill for building and maintaining indexed Markdown knowledge bases. Generates deterministic hierarchical indexes and cross-links, with scoped map, search, read, update, and lint workflows. Apache-2.0.
 
+**KuaiFix** (web: [kuaifix](https://xn--2esp7m.xn--udsye.art/KuaiFix/KuaiFix.html), github: [GallantTarry/kuaifix :octocat:](https://github.com/GallantTarry/kuaifix)) - Zero-dependency Markdown URL formatter CLI and live clipboard auto-fixer for Windows, macOS, and Linux.
+
 
 ### Babelmark
 
@@ -54,6 +56,8 @@
 ### Markdown to Website / Blog
 
 **Glyph** (web: [`glyph-md.github.io`](https://glyph-md.github.io), github: [`hamidfzm/glyph` :octocat:](https://github.com/hamidfzm/glyph)) - native, cross-platform desktop app to view and edit folders of Markdown, with export to HTML, PDF, DOCX, and EPUB. GitHub Flavored Markdown, KaTeX math, Mermaid diagrams, wikilinks, and a graph view. Free & open source (MIT), built with Rust/Tauri.
+
+**KuaiBlog** (web: [kuaiblog](https://xn--2esp7m.xn--udsye.art/KuaiBlog/KuaiBlog.html), github: [GallantTarry/kuaiblog :octocat:](https://github.com/GallantTarry/kuaiblog)) - Zero-bundler Docsify Markdown blog engine with npm CLI scaffolding, dual light/dark themes, Mermaid, MathJax, and RSS 2.0 generation.
 
 
 ### Markdown to Email
