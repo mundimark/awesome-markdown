@@ -67,6 +67,8 @@
 
 **MDMagic** (web: https://mdmagic.ai, github: https://github.com/MDMagic-MCP/mdmagic-mcp-server) - convert Markdown to Word, PDF, and HTML using your own Word templates - letterhead, fonts, branding applied automatically. Web app + MCP server for Claude, Cursor, OpenClaw, and any MCP-compatible AI assistant. Freemium.
 
+**Save Any Page Markdown Tools** (web: [saveany.page/tools](https://saveany.page/tools/)) Free, zero-upload browser-local converters for Markdown to PDF (A4/Letter, custom margins, 3 layout themes), Word (`.docx`), HTML (fragment or full document), and mind maps (`.xmind`, OPML, FreeMind, SVG, PNG). Runs 100% client-side with no account, no ads, and no tracking.
+
 
 ### Markdown Styles / Documents / Pages
 
@@ -100,6 +102,8 @@
 
 
 ### Hypertext Markup Language (HTML) to Markdown
+
+**Save Any Page HTML to Markdown** (web: [saveany.page/tools/html-to-markdown](https://saveany.page/tools/html-to-markdown/)) Browser-local rich-text and HTML to GitHub-flavored Markdown converter. Strips scripts, styles, nav/footer boilerplate and supports one-click handoff to local DOCX, PDF, or XMind export with zero uploads.
 
 
 ### Source Code to Markdown
