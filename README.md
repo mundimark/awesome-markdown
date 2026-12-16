@@ -440,7 +440,7 @@ a free web alternative to PowerPoint and Keynote in Ruby
 
 
 
-**BookTemplatesPro** ([booktemplatespro.com](https://www.booktemplatespro.com/)) - Downloadable LaTeX book templates for independent authors: coordinated interiors and covers, editable typography, sample PDFs to inspect before buying, and instructions for working with an AI coding assistant. Templates from $29; a local LaTeX setup or compatible online editor is required. For authors whose manuscript pipeline ends in LaTeX rather than Markdown.
+**BookTemplatesPro** (web: [booktemplatespro.com](https://www.booktemplatespro.com/)) - downloadable LaTeX book templates for independent authors, with coordinated interiors and covers, editable typography, and sample PDFs; templates from $29, a local LaTeX setup or compatible online editor is required
 
 ### Markdown to Table of Contents (TOC)
 
