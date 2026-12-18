@@ -100,7 +100,7 @@
 
 
 ### Hypertext Markup Language (HTML) to Markdown
-
+**MDConverter**  (web: [mdconverter.com](https://mdconverter.com), github: [whiskerside/mdconverter-extension](https://github.com/whiskerside/mdconverter-extension)) - Zero-dependency Manifest V3 browser extension (Chrome, Edge & Firefox) that converts webpages, selections, and AI chat responses to clean GitHub-Flavored Markdown 100% locally, paired with a client-side web toolkit for 16 bidirectional Office/PDF/HTML/CSV ↔ Markdown conversions (zero uploads).
 
 ### Source Code to Markdown
 
