@@ -343,6 +343,7 @@ to be done
 - [mdsf](https://github.com/hougesen/mdsf) - Use your preferred code formatter to format markdown code snippets.
 - [vscode-markdownlint](https://github.com/DavidAnson/vscode-markdownlint) - [Visual Studio Code Plugin](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint) enabling in-place linting of markdown files.
 - [mado](https://github.com/akiomik/mado) - A fast Markdown linter written in Rust. GitHub Actions are supported.
+- [PackReady](https://github.com/Foxy9795/packready) - Check local Markdown links, images and wiki embeds for missing files before copying a folder offline. Reports source lines and can fail CI on blockers.
 
 
 ### Markdown Web Components / Custom Elements
