@@ -67,6 +67,8 @@
 
 **MDMagic** (web: https://mdmagic.ai, github: https://github.com/MDMagic-MCP/mdmagic-mcp-server) - convert Markdown to Word, PDF, and HTML using your own Word templates - letterhead, fonts, branding applied automatically. Web app + MCP server for Claude, Cursor, OpenClaw, and any MCP-compatible AI assistant. Freemium.
 
+**Fullbleed** (web: [Markdown editor](https://fullbleed-engine.github.io/fullbleed-node/), github: [fullbleed-engine/fullbleed-node](https://github.com/fullbleed-engine/fullbleed-node)) - convert Markdown to PDF in a browser, from the command line or in [GitHub Actions](https://github.com/fullbleed-engine/pdf-action). Supports print CSS, local images and PNG previews. MIT-licensed.
+
 
 ### Markdown Styles / Documents / Pages
 
