@@ -419,6 +419,7 @@ a free web alternative to PowerPoint and Keynote in Ruby
 - [markdown-pdf :octocat:](https://github.com/alanshaw/markdown-pdf), [(npm Package)](https://www.npmjs.com/package/markdown-pdf) -  converts Markdown files to PDFs
 - [em-dee-pdf :octocat:](https://github.com/brendandebeasi/em-dee-pdf) - converts Markdown files to styled PDFs using Typst with 18 built-in themes, LaTeX math, and syntax highlighting
 - [Resumx](https://resumx.dev) [:octocat:](https://github.com/resumx/resumx) - Markdown resume renderer with auto page-fitting that outputs PDF, HTML, DOCX, and PNG
+- [Onyxcine PDF](https://onyxcine.com/pdf), [(MCP)](https://github.com/THANGHYPER/onyxcine-pdf-mcp) - converts Markdown (with GFM tables and headings) and HTML to styled A4 PDFs via API or MIT MCP server (50 free renders/month)
 
 
 ### Markdown Styles / Documents / Pages
