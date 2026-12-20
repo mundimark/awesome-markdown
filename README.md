@@ -507,6 +507,7 @@ More
 
 - [heckyesmarkdown.com](http://heckyesmarkdown.com) - instantly convert a webpage to markdown; the service presents a simple interface that converts any reasonable web page into markdown (note: the service seems to use the Readability API to remove all the non-content cruft from the source page before proceeding with markdownification)
 - [Markdown Web Clipper :octocat:](https://github.com/Tigrandza/markdown-web-clipper) - free, MIT-licensed Chrome extension that converts any webpage to clean Markdown (tables, code blocks, math, footnotes) and saves it to a local folder, GitHub Gist, or the clipboard
+- [WebReader :octocat:](https://github.com/induciveai/inducive-webreader) - hosted API that turns any public URL into clean, LLM-ready Markdown plus structured metadata (title, author, published date, main image, description) in one POST; deterministic fetch + parse with no LLM in the request path. Sold on [api.market](https://api.market/store/inducive/webreader) with a free trial and paid plans from $9/month.
 
 ### Source Code to Markdown
 
