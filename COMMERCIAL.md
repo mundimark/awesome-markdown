@@ -29,3 +29,7 @@
 ## Mermaid Diagrams to Portable Document Format (PDF)
 
 - [Mermaid Online](https://mermaidonline.org) - free browser-based Mermaid diagram converter for previewing diagrams and exporting PNG, SVG, JPG, WebP, and PDF assets. No signup or watermark.
+
+## Markdown to Slides
+
+- [PixelDeck](https://apps.bonates.com/pixeldeck/) - native macOS app for turning Markdown into slides with code blocks, diagrams, and optional CRT effects. Exports to PDF, standalone HTML, and MP4. Paid, one-time purchase.
