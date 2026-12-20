@@ -11,6 +11,8 @@
 
 ### Hypertext Markup Language (HTML) to Markdown
 
+- [Page2MD](https://newkwlab.com/page2md/) - turn any web page into clean, LLM-ready Markdown via API, MCP or web UI; strips navigation/ads and reports token counts versus raw HTML.
+
 - [Minibase](https://www.minibase.md), [(Chrome Web Store)](https://chromewebstore.google.com/detail/mamnlljnkigkhppbjhmpdeocobcbobdp) - one-click browser extension (Chrome and Firefox) that turns any webpage into clean Markdown using AI. Handles X/Twitter threads, YouTube transcripts, Instagram reels, TikToks, and standard pages. Optional macOS and Windows companion app (Minibase Vault) stores saves locally and exposes them to Claude via MCP. (formerly Save)
    
 ### PDF to Markdown
