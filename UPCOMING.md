@@ -65,6 +65,8 @@
 
 ### Markdown to Portable Document Format (PDF)
 
+**Docamole** ([website](https://docamole.dev/), [source](https://github.com/pietrax/docamole)) - Export Markdown to PDF and editable Word documents offline with the same template, logo and fonts. The macOS and Windows apps include Pandoc and Typst. Also available as a CLI and a local MCP server. MIT license.
+
 **MDMagic** (web: https://mdmagic.ai, github: https://github.com/MDMagic-MCP/mdmagic-mcp-server) - convert Markdown to Word, PDF, and HTML using your own Word templates - letterhead, fonts, branding applied automatically. Web app + MCP server for Claude, Cursor, OpenClaw, and any MCP-compatible AI assistant. Freemium.
 
 
