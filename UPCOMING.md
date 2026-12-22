@@ -37,6 +37,8 @@
 
 **wiki** (web: [docs.plasma.ai/wiki](https://docs.plasma.ai/wiki), github: [plasma-ai/wiki](https://github.com/plasma-ai/wiki), pypi: [plasma-wiki](https://pypi.org/project/plasma-wiki/)) Python CLI and Agent Skill for building and maintaining indexed Markdown knowledge bases. Generates deterministic hierarchical indexes and cross-links, with scoped map, search, read, update, and lint workflows. Apache-2.0.
 
+**NavoKit Markdown to Image** (web: [navokit.com/en/tools/markdown-to-image](https://www.navokit.com/en/tools/markdown-to-image), github: [Blackdcp/navokit](https://github.com/Blackdcp/navokit)) Free, browser-local Markdown-to-PNG card studio with live preview for headings, lists, quotes, tables, and code blocks. Includes 5 light/dark themes, Sans/Serif/Mono typography, Auto/4:5/16:9/1:1 aspect ratios, and 2x/3x HD PNG copy or download with no login and no server uploads.
+
 
 ### Babelmark
 
