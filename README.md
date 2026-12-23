@@ -507,6 +507,7 @@ More
 
 - [heckyesmarkdown.com](http://heckyesmarkdown.com) - instantly convert a webpage to markdown; the service presents a simple interface that converts any reasonable web page into markdown (note: the service seems to use the Readability API to remove all the non-content cruft from the source page before proceeding with markdownification)
 - [Markdown Web Clipper :octocat:](https://github.com/Tigrandza/markdown-web-clipper) - free, MIT-licensed Chrome extension that converts any webpage to clean Markdown (tables, code blocks, math, footnotes) and saves it to a local folder, GitHub Gist, or the clipboard
+- [Markdown Converter by Mohit Goyal](https://mohitgoyal.in/tools/markdown-converter) - free in-browser converter that turns formatted text from Google Docs, Word, Notion or any web page (or a .docx / .html file) into GitHub-flavored Markdown, and Markdown back into rich text; nothing is uploaded, no sign-up
 
 ### Source Code to Markdown
 
