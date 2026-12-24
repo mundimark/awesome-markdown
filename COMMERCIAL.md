@@ -16,6 +16,7 @@
 ### PDF to Markdown
 
 - [pdfmarkdown.app](https://pdfmarkdown.app) - free, in-browser PDF to Markdown converter; keeps tables, formulas and images, with side-by-side output you can check. No upload, no signup. Also Markdown to PDF.
+- [Craft Markdown](https://www.craftmarkdown.com) - free, in-browser converter that turns PDF, Word, Excel, HTML, CSV and JSON files into Markdown. No upload, no signup. Scanned PDFs aren't supported.
 
 ### Social Media to Markdown
 
