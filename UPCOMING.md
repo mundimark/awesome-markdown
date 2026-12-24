@@ -48,6 +48,8 @@
 
 **slopless**  (github: [seochecks-ai/slopless](https://github.com/seochecks-ai/slopless), npm: [slopless](https://www.npmjs.com/package/slopless)) Deterministic textlint preset and CLI to flag AI-generated and padded English prose without calling an LLM. It catches the common "LLM tells" — hollow framing, fake "not X but Y" contrasts, hedging, em-dash overuse, vacuous closers — and emits reproducible JSON findings, so it runs in CI. Use it via `npx slopless` or as a textlint preset (`"preset-slopless": true`). MIT-licensed.
 
+**verify-citations-action** (web: [app.anagumai.com/free-tools/citation-verifier](https://app.anagumai.com/free-tools/citation-verifier), github: [lewis-hue/verify-citations-action](https://github.com/lewis-hue/verify-citations-action)) Zero-dependency Python CLI and GitHub Action that scans `.md` and `.bib` files on pull requests, verifying extracted DOIs against Crossref and OpenAlex to flag unresolved, hallucinated, or retracted scholarly references with inline PR annotations and job summaries. MIT-licensed.
+
 ### Markdown Web Components / Custom Elements
 
 
