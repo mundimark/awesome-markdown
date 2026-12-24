@@ -471,6 +471,8 @@ a free web alternative to PowerPoint and Keynote in Ruby
 
 - [file2markdown.ai](https://file2markdown.ai) - AI-powered converter that turns PDFs, Word docs, and images into clean structured Markdown. Optimized for RAG pipelines and Obsidian. Free tier available (20 conversions/day).
 
+- [markitdown-rattle :octocat:](https://github.com/apenugon/markitdown-rattle) - zero-Python, formally verified `markitdown` replacement (DOCX, XLSX, PPTX, HTML, CSV, TSV, JSON, and PDF to GitHub-Flavored Markdown) in a single 362 KB static Linux binary with pure-Rattle ZIP+DEFLATE and AnTT-proved zip-bomb & XXE guards
+
 ### WordStar to Markdown
 - [ws2markdown](https://code.rosaelefanten.org/ws2markdown) - convert WordStar (.ws) into Markdown (.md) files
 
