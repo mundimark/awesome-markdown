@@ -38,6 +38,8 @@
 **wiki** (web: [docs.plasma.ai/wiki](https://docs.plasma.ai/wiki), github: [plasma-ai/wiki](https://github.com/plasma-ai/wiki), pypi: [plasma-wiki](https://pypi.org/project/plasma-wiki/)) Python CLI and Agent Skill for building and maintaining indexed Markdown knowledge bases. Generates deterministic hierarchical indexes and cross-links, with scoped map, search, read, update, and lint workflows. Apache-2.0.
 
 
+**moonmark** (web: [yuxuan-fan.github.io/moonmark](https://yuxuan-fan.github.io/moonmark/), github: [yuxuan-fan/moonmark](https://github.com/yuxuan-fan/moonmark)) CommonMark parser and HTML renderer written in MoonBit, passing 655/655 CommonMark spec examples, with GFM extensions, chat-safe mode, CLI, online editor, TOML/JSON/YAML conversion. MIT.
+
 ### Babelmark
 
 
