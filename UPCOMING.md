@@ -38,6 +38,9 @@
 **wiki** (web: [docs.plasma.ai/wiki](https://docs.plasma.ai/wiki), github: [plasma-ai/wiki](https://github.com/plasma-ai/wiki), pypi: [plasma-wiki](https://pypi.org/project/plasma-wiki/)) Python CLI and Agent Skill for building and maintaining indexed Markdown knowledge bases. Generates deterministic hierarchical indexes and cross-links, with scoped map, search, read, update, and lint workflows. Apache-2.0.
 
 
+**pandoc-verify-dois** (github: [lewis-hue/pandoc-verify-dois](https://github.com/lewis-hue/pandoc-verify-dois), web: [app.anagumai.com/free-tools/citation-verifier](https://app.anagumai.com/free-tools/citation-verifier)) MIT Pandoc Lua filter and Python helper that verifies DOIs, retractions, and BibTeX publication years in Markdown and Quarto builds via Crossref and OpenAlex.
+
+
 ### Babelmark
 
 
