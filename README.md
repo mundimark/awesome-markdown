@@ -92,6 +92,7 @@ Generated with [markedpp](#markedpp). Get [nodejs](https://nodejs.org) first
   * [Markdown to Email](#markdown-to-email)
   * [Markdown to Presentation / Slideshow](#markdown-to-presentation--slideshow)
   * [Markdown to Portable Document Format (PDF)](#markdown-to-portable-document-format-pdf)
+  * [Markdown to Microsoft Word](#markdown-to-microsoft-word)
   * [Markdown Styles / Documents / Pages](#markdown-styles--documents--pages)
   * [Markdown to Books](#markdown-to-books)
   * [Markdown to Table of Contents (TOC)](#markdown-to-table-of-contents-toc)
@@ -419,6 +420,11 @@ a free web alternative to PowerPoint and Keynote in Ruby
 - [markdown-pdf :octocat:](https://github.com/alanshaw/markdown-pdf), [(npm Package)](https://www.npmjs.com/package/markdown-pdf) -  converts Markdown files to PDFs
 - [em-dee-pdf :octocat:](https://github.com/brendandebeasi/em-dee-pdf) - converts Markdown files to styled PDFs using Typst with 18 built-in themes, LaTeX math, and syntax highlighting
 - [Resumx](https://resumx.dev) [:octocat:](https://github.com/resumx/resumx) - Markdown resume renderer with auto page-fitting that outputs PDF, HTML, DOCX, and PNG
+
+
+### Markdown to Microsoft Word
+
+- [md2nativedocx](https://md2nativedocx.com) [:octocat:](https://github.com/nicolasbridelance/md2nativedocx) - converts Markdown to Word (.docx) and back with Pandoc, writing Mermaid and PlantUML diagrams as editable Word shapes, SmartArt and charts; runs in the browser (no upload), in VS Code and on the command line
 
 
 ### Markdown Styles / Documents / Pages
