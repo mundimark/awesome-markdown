@@ -9,7 +9,7 @@
 
 ### Markdown Libraries & Tools
 
-**Voalc Markdown Studio** (web: [markdown.voalc.com](https://markdown.voalc.com/), github: [voalc/markdown](https://github.com/voalc/markdown), npm: [@voalc/markdown-studio](https://www.npmjs.com/package/@voalc/markdown-studio)) Client-side multi-dialect Markdown and rich-text editor, JavaScript library, and CLI. Converts a single document between rich text, GitHub, Reddit (with Old Reddit strict mode), Discord, Slack mrkdwn, and CommonMark, and exports to standalone HTML, PDF, or DOCX for free. Runs entirely in the browser with offline support and no uploads. MIT-licensed.
+**Voalc Markdown Studio** (web: [markdown.voalc.com](https://markdown.voalc.com/), github: [voalc/markdown](https://github.com/voalc/markdown), npm: [@voalc/markdown-studio](https://www.npmjs.com/package/@voalc/markdown-studio)) Client-side multi-dialect Markdown and rich-text editor, JavaScript library, and CLI. Converts a single document between rich text, GitHub, Reddit (with Old Reddit strict mode), Discord, Slack mrkdwn, and CommonMark, and exports to standalone HTML, PDF, or DOCX for free. Runs entirely in the browser with offline support. MIT-licensed.
 
 **Markstream Vue** (web: [markstream.simonhe.me](https://markstream.simonhe.me/), github: [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue), npm: [markstream-vue](https://www.npmjs.com/package/markstream-vue)) Vue 3 Markdown renderer for AI/chat streaming. It renders incomplete, token-by-token Markdown with low-jitter updates and supports Mermaid, KaTeX, syntax-highlighted code, safe HTML, SSR, and long responses. MIT-licensed.
 
