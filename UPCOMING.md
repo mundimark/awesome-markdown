@@ -72,7 +72,7 @@
 
 
 ### Markdown to Books
-
+**KDP Pre-Flight Inspector** (web: [velvetjourneys.github.io/kdp-preflight-inspector](https://velvetjourneys.github.io/kdp-preflight-inspector/), github: [VelvetJourneys/kdp-preflight-inspector](https://github.com/VelvetJourneys/kdp-preflight-inspector)) Free browser-local QA tool for book authors exporting print PDFs and EPUB 3 from Markdown. Checks interior PDF TrimBox/bleed/embedded fonts, 300 DPI cover/spine geometry, 50-byte UTF-8 keywords, EPUB 3 / EU EAA accessibility, EPUB/A (ISO/IEC 22424:2026), and W3C TDMRep metadata with zero server uploads. Zero-dependency HTML/JS, MIT-licensed.
 
 
 ### Markdown to Table of Contents (TOC)
