@@ -29,3 +29,7 @@
 ## Mermaid Diagrams to Portable Document Format (PDF)
 
 - [Mermaid Online](https://mermaidonline.org) - free browser-based Mermaid diagram converter for previewing diagrams and exporting PNG, SVG, JPG, WebP, and PDF assets. No signup or watermark.
+
+## Markdown to Books
+
+- [BookTemplatesPro](https://www.booktemplatespro.com/) - LaTeX book interior and cover templates for independent authors publishing print books (for example on Amazon KDP). Start from a Markdown or Word manuscript, use the included AI-assistant ingestion prompt to typeset it, then compile interior and cover PDFs with XeLaTeX or LuaLaTeX. Eleven designs with sample PDFs, from $29 one-time, local LaTeX setup or a compatible online editor required.
