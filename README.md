@@ -343,6 +343,7 @@ to be done
 - [mdsf](https://github.com/hougesen/mdsf) - Use your preferred code formatter to format markdown code snippets.
 - [vscode-markdownlint](https://github.com/DavidAnson/vscode-markdownlint) - [Visual Studio Code Plugin](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint) enabling in-place linting of markdown files.
 - [mado](https://github.com/akiomik/mado) - A fast Markdown linter written in Rust. GitHub Actions are supported.
+- [skillmd-lint](https://github.com/Mine-FNL/skillmd-lint) - An offline linter for SKILL.md agent-skill files that applies 34 rules to frontmatter, trigger phrases and spec compliance, validates frontmatter against a JSON Schema, and exits non-zero on errors so it can run in CI and as a pre-commit hook.
 
 
 ### Markdown Web Components / Custom Elements
