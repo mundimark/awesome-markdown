@@ -101,6 +101,8 @@
 
 ### Hypertext Markup Language (HTML) to Markdown
 
+**ClipMD** (web: [wuzhu2026.github.io/clipmd](https://wuzhu2026.github.io/clipmd/), github: [wuzhu2026/clipmd-extension](https://github.com/wuzhu2026/clipmd-extension), edge: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/aiaenjfcoaeccfhanlfbpeklhofgjnno)) Free, MIT-licensed, zero-dependency MV3 browser extension (201 lines of auditable JS, no `<all_urls>`, no background scripts) that converts selected HTML snippets into clean Markdown with fenced code language tags, formulas, and a live preview before copying.
+
 
 ### Source Code to Markdown
 
