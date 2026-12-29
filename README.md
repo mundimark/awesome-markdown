@@ -469,6 +469,8 @@ a free web alternative to PowerPoint and Keynote in Ruby
 
 - [doc2md :octocat:](https://github.com/orangefineblue/doc2md) - high-fidelity PDF, DOCX, and PPTX to Markdown conversion pipeline with multi-extractor support (pymupdf, pdfplumber, MinerU), image extraction, per-image classification, and multi-stage quality control
 
+- [doc2md for Mac :octocat:](https://github.com/nixonsucuc/doc2md) - free Mac app and command-line tool that converts PDFs, scans, Office files and email to Markdown on your own machine; keeps tables and page numbers, and notes in the file what it could not read
+
 - [file2markdown.ai](https://file2markdown.ai) - AI-powered converter that turns PDFs, Word docs, and images into clean structured Markdown. Optimized for RAG pipelines and Obsidian. Free tier available (20 conversions/day).
 
 ### WordStar to Markdown
