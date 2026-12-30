@@ -93,6 +93,7 @@
 ### PDF / Office Documents to Markdown
 
 - [FolioMD](https://foliomd.es) - Free online PDF to Markdown converter with OCR, table extraction, and image support.
+- [markforge](https://github.com/OsamehCode/markforge) - Lightweight document-to-Markdown converter (docx, xlsx, pptx, html, csv, json), stdlib-first Python with zero required dependencies, built for LLM/RAG ingestion. MIT-licensed.
 
 ### WordStar to Markdown
 
