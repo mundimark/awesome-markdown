@@ -414,6 +414,8 @@ a free web alternative to PowerPoint and Keynote in Ruby
 
 **markdeep-slides** (github: [markdeep-slides](https://github.com/doersino/markdeep-slides)) - Browser-side rendering of Markdown as slide deck
 
+**SlideSnap** (website: [SlideSnap](https://slidesnap.doushahelp.win/), github: [`slidesnap`](https://github.com/lang-d/slidesnap)) - Offline client-side converter turning Markdown into native editable PowerPoint (`.pptx`) decks with speaker notes, tables, KPI cards, and code blocks.
+
 ### Markdown to Portable Document Format (PDF)
 
 - [markdown-pdf :octocat:](https://github.com/alanshaw/markdown-pdf), [(npm Package)](https://www.npmjs.com/package/markdown-pdf) -  converts Markdown files to PDFs
