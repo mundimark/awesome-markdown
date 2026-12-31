@@ -323,6 +323,9 @@ Is extensible with [plugins](https://www.npmjs.com/search?q=keywords:markdown-it
 **markdown-to-jsx**
 (web: [markdown-to-jsx.quantizor.dev](https://markdown-to-jsx.quantizor.dev), github: [markdown-to-jsx :octocat:](https://github.com/quantizor/markdown-to-jsx), [npm](https://www.npmjs.com/package/markdown-to-jsx)) A very fast and versatile markdown toolchain. Output to AST, React, React Native, SolidJS, Vue, HTML, and more!
 
+**See the Forest Atlas**
+(web: [community.obsidian.md/plugins/seetheforest-atlas](https://community.obsidian.md/plugins/seetheforest-atlas), github: [seetheforest-obsidian-plugin :octocat:](https://github.com/SeeTForest/seetheforest-obsidian-plugin)) Free desktop Obsidian plugin that visualizes local Markdown folders and wiki-links as an interactive Canvas/WebAudio star map and exports a filename-free personal knowledge card.
+
 ### Babelmark
 
 - [Babelmark 2]() - a tool for comparing the output of various implementations of Markdown syntax
