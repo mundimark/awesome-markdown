@@ -63,6 +63,8 @@
 
 ### Markdown to Presentation / Slideshow
 
+**MoCard**  (web: [2455418937wang-coder.github.io/mocard](https://2455418937wang-coder.github.io/mocard/), github: [2455418937wang-coder/mocard](https://github.com/2455418937wang-coder/mocard)) Client-side Markdown-to-carousel card studio running 100% in the browser with zero server uploads. Features a zero-HTML-injection AST parser, fence-aware slide splitting (`---`), CJK/Latin density-aware auto-pagination, multi-aspect-ratio themes (4:5, 3:4, 16:9, 1:1), and local PNG/ZIP/PDF export. Built with React 19 and TypeScript.
+
 ### Markdown to Portable Document Format (PDF)
 
 **MDMagic** (web: https://mdmagic.ai, github: https://github.com/MDMagic-MCP/mdmagic-mcp-server) - convert Markdown to Word, PDF, and HTML using your own Word templates - letterhead, fonts, branding applied automatically. Web app + MCP server for Claude, Cursor, OpenClaw, and any MCP-compatible AI assistant. Freemium.
