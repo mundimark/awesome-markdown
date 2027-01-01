@@ -419,6 +419,7 @@ a free web alternative to PowerPoint and Keynote in Ruby
 - [markdown-pdf :octocat:](https://github.com/alanshaw/markdown-pdf), [(npm Package)](https://www.npmjs.com/package/markdown-pdf) -  converts Markdown files to PDFs
 - [em-dee-pdf :octocat:](https://github.com/brendandebeasi/em-dee-pdf) - converts Markdown files to styled PDFs using Typst with 18 built-in themes, LaTeX math, and syntax highlighting
 - [Resumx](https://resumx.dev) [:octocat:](https://github.com/resumx/resumx) - Markdown resume renderer with auto page-fitting that outputs PDF, HTML, DOCX, and PNG
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) - Chrome extension that exports ChatGPT, Claude, Gemini, and DeepSeek conversations to Markdown, styled PDF, and JSON locally with code blocks and math preserved
 
 
 ### Markdown Styles / Documents / Pages
