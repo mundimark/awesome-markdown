@@ -29,3 +29,7 @@
 ## Mermaid Diagrams to Portable Document Format (PDF)
 
 - [Mermaid Online](https://mermaidonline.org) - free browser-based Mermaid diagram converter for previewing diagrams and exporting PNG, SVG, JPG, WebP, and PDF assets. No signup or watermark.
+
+## Markdown Documentation Hosting
+
+- [DocFoil](https://docfoil.com/) - Hosts documentation sites built from Markdown, MkDocs or OpenAPI files, public or behind a username and password. Free plan, sign-up needed.
