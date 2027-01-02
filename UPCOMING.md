@@ -67,6 +67,8 @@
 
 **MDMagic** (web: https://mdmagic.ai, github: https://github.com/MDMagic-MCP/mdmagic-mcp-server) - convert Markdown to Word, PDF, and HTML using your own Word templates - letterhead, fonts, branding applied automatically. Web app + MCP server for Claude, Cursor, OpenClaw, and any MCP-compatible AI assistant. Freemium.
 
+**Engross**  (github: [artob/engross](https://github.com/artob/engross), crates: [engross](https://crates.io/crates/engross)) Command-line tool and Rust library that typesets legal documents written in Markdown, such as agreements, NDAs, board consents, and stock certificates, as PDFs ready to sign, in the style of standard US company paperwork. It fills in `[bracketed]` placeholders, marks a PDF as a draft while any is still open, signs for a party in handwriting or leaves fields for e-signature services, and attaches other PDFs. Typst is built in. Public domain (Unlicense).
+
 
 ### Markdown Styles / Documents / Pages
 
