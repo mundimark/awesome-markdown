@@ -414,6 +414,8 @@ a free web alternative to PowerPoint and Keynote in Ruby
 
 **markdeep-slides** (github: [markdeep-slides](https://github.com/doersino/markdeep-slides)) - Browser-side rendering of Markdown as slide deck
 
+**deckc** (web: [`longint2.github.io/deckc`](https://longint2.github.io/deckc/), github: [`longint2/deckc`](https://github.com/longint2/deckc)) - Pure-Rust CLI that compiles Markdown (`---` slides, GFM tables, charts, flows, and speaker notes) directly to native editable `.pptx` with deterministic layout linting, a live-reload preview studio (`deckc watch`), and bidirectional `.pptx` to Markdown (`deckc to-md`).
+
 ### Markdown to Portable Document Format (PDF)
 
 - [markdown-pdf :octocat:](https://github.com/alanshaw/markdown-pdf), [(npm Package)](https://www.npmjs.com/package/markdown-pdf) -  converts Markdown files to PDFs
