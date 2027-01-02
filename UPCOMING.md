@@ -98,6 +98,8 @@
 
 ### Various Note Formats to Markdown
 
+**Kindle Clippings to Markdown** (web: [moretea-lab.tech/tools/kindle-clippings-to-markdown](https://moretea-lab.tech/tools/kindle-clippings-to-markdown/)) Free browser-local converter that turns Kindle `My Clippings.txt` highlights, notes, and bookmarks into clean, grouped Markdown (`.md`) files with duplicate removal, callout styles, and YAML frontmatter. Runs 100% client-side with zero uploads and no signup.
+
 
 ### Hypertext Markup Language (HTML) to Markdown
 
