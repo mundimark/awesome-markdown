@@ -94,6 +94,8 @@
 
 - [FolioMD](https://foliomd.es) - Free online PDF to Markdown converter with OCR, table extraction, and image support.
 
+- [sekkei2md :octocat:](https://github.com/nanda-thant/sekkei2md) - converts Japanese "grid-paper" Excel design documents (設計書 / 方眼紙 .xlsx) into Markdown tables, headings and lists, and adds a git textconv so `git diff` on .xlsx shows readable Markdown (Python, PyPI: sekkei2md).
+
 ### WordStar to Markdown
 
 ### Various Note Formats to Markdown
